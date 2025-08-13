@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Samuel Corso Leonel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Samuel Corso Leonel</h1>
+    </header>
+
+    <!-- Apresentação -->
+    <section>
+        <h2>Sobre mim</h2>
+        <p>Olá! Meu nome é Samuel e estou estudando IoT e programação. Sou apaixonado por tecnologia e adoro aprender coisas novas.</p>
+        <p>Meu objetivo é desenvolver soluções criativas que facilitem a vida das pessoas e contribuam para o avanço tecnológico.</p>
+    </section>
+
+    <!-- Lista de habilidades -->
+    <section>
+        <h2>Minhas habilidades</h2>
+        <ul>
+            <li>HTML e CSS</li>
+            <li>JavaScript básico</li>
+            <li>Internet das Coisas (IoT)</li>
+            <li>Trabalho em equipe</li>
+        </ul>
+    </section>
+
+    <!-- Imagem -->
+    <section>
+        <h2>Foto/Avatar</h2>
+        <img src="samuel_corso.webp" alt="Foto de Samuel" width="200">
+    </section>
+    <button onclick="alternarContato()">Mostrar/Ocultar Contato</button>
+    <button onclick="alternarFundo()">Trocar Tema</button>
+
+
+    <script>
+        function alternarContato(){
+            let Contato = document.getElementById("Contato")
+            Contato.classList.toggle("escondido")
+        }
+        function alternarFundo(){
+            document.body.classList.toggle("escuro")
+        }
+
+    </script>
+    <!-- Contato -->
+    <section id="Contato">
+        <h2>Contato</h2>
+        <p>Você pode falar comigo através dos links abaixo:</p>
+        <ul>
+            <li><a href="mailto:samuel_leonel@estudante.sesisenai.org.br">E-mail</a></li>
+            <li><a href="https://instagram.com/samuelcorsoleonel" target="_blank">Instagram</a></li>
+        </ul>
+    </section>
+</body>
+</html>
